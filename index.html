@@ -276,6 +276,8 @@ body.dark .project small{color:var(--accent)}
 .project h3{font-family:var(--font-serif);font-weight:600;font-size:20px;margin:10px 0 8px;letter-spacing:.3px}
 .project p{color:var(--muted);font-size:14.5px}
 .project-link{font-weight:600;font-size:14px;color:var(--accent-ink);display:inline-flex;align-items:center;gap:6px}
+.wip{display:inline-block;font-size:11px;font-weight:700;color:#b07a1f;background:rgba(217,164,65,.16);border:1px solid rgba(217,164,65,.4);border-radius:999px;padding:2px 9px;vertical-align:3px;margin-left:6px;letter-spacing:.04em}
+body.dark .wip{color:var(--gold)}
 body.dark .project-link{color:var(--accent)}
 .project-link .arrow{transition:transform .2s}
 .project-link:hover .arrow{transform:translateX(4px)}
@@ -456,6 +458,18 @@ body.dark .project-link{color:var(--accent)}
         <article class="project">
           <div><small>Automation · Bilibili</small><h3>B 漫章节导出</h3><p>把已购漫画章节批量导出成 PDF / ZIP，保留原图比例与顺序。</p></div>
           <a class="project-link" href="https://github.com/mdy114514mdy/bili-manga-downloader" target="_blank" rel="noopener">查看源码 <span class="arrow">→</span></a>
+        </article>
+        <article class="project">
+          <div><small>Automation · Bilibili</small><h3>B 站视频下载</h3><p>油猴脚本：在分享按钮旁加下载入口，列出全部 DASH 流（分辨率/帧率/码率/编码），多线程分块下载、流式落盘。</p></div>
+          <a class="project-link" href="https://github.com/mdy114514mdy/bili-video-downloader" target="_blank" rel="noopener">查看源码 <span class="arrow">→</span></a>
+        </article>
+        <article class="project">
+          <div><small>Game · Minecraft</small><h3>YYMC · 全平台 MC 启动器</h3><p>同一个内核跑 Windows / Android / iOS / Web 镜像四端：Windows 单文件版、Android 本机中转、iOS WKWebView 套壳、纯网页镜像。</p></div>
+          <a class="project-link" href="https://github.com/mdy114514mdy/yymc-desktop" target="_blank" rel="noopener">查看源码 <span class="arrow">→</span></a>
+        </article>
+        <article class="project">
+          <div><small>iOS · WIP · Minecraft</small><h3>fcl-ios 启动器 <span class="wip">开发中</span></h3><p>Fold Craft Launcher 的 iOS 移植（GPL-3.0 fork）：CI 出未签名 ipa，内置 JRE，正在攻 Vulkan 渲染与模组加载。</p></div>
+          <a class="project-link" href="https://github.com/mdy114514mdy/fcl-ios" target="_blank" rel="noopener">查看进度 <span class="arrow">→</span></a>
         </article>
       </div>
     </div>
